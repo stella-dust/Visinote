@@ -1,0 +1,7 @@
+{
+  "name": "Visinote.ai",
+  "description": "A customer visit assistant that organizes verbal descriptions into structured minutes using AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
